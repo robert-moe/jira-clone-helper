@@ -1,0 +1,6 @@
+atlassian-python-api==4.0.4
+pip-system-certs==4.0
+openpyxl==3.1.5
+docopt==0.6.2
+requests~=2.32.4
+python-dotenv==1.1.1

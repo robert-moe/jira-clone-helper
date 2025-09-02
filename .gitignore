@@ -1,0 +1,12 @@
+__pycache__
+.DS_Store
+logs/
+data/
+tmp/
+maps/
+.venv/
+.vscode/
+config.py
+.env
+.idea/
+api/REST
